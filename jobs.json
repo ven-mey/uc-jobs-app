@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-11-29T05:44:11.520Z",
-  "count": 1123,
+  "updated_at": "2026-11-29T15:05:24.989Z",
+  "count": 1126,
   "results": [
+    {
+      "title": "Assistant Clinical Research Coordinator",
+      "location": "Irvine",
+      "category": "Clinical Laboratory Services",
+      "date": "11/28/2026",
+      "url": "https://careers-uci.icims.com/jobs/159788/job",
+      "scraped_at": "2026-11-29T15:05:23.580Z"
+    },
+    {
+      "title": "Central Service Tech II",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Support Services",
+      "date": "11/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34062",
+      "scraped_at": "2026-11-29T15:05:23.581Z"
+    },
+    {
+      "title": "Endpoint Operations Support Analyst",
+      "location": "Los Angeles Medical Center",
+      "category": "Information Technology",
+      "date": "11/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34243",
+      "scraped_at": "2026-11-29T15:05:23.582Z"
+    },
     {
       "title": "(RN) Registered Nurse - MOP Special Procedures",
       "location": "San Diego Health System",
