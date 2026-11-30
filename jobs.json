@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T23:42:39.212Z",
-  "count": 1126,
+  "updated_at": "2026-11-30T06:19:58.701Z",
+  "count": 1122,
   "results": [
     {
       "title": "Assistant Clinical Research Coordinator",
@@ -8977,38 +8977,6 @@
       "date": "11/2/2026",
       "url": "https://careers-uci.icims.com/jobs/153202/job",
       "scraped_at": "2026-11-03T22:55:27.754Z"
-    },
-    {
-      "title": "(RN) Pulmonary Specialty Clinic Nurse",
-      "location": "San Diego Health System",
-      "category": "Nursing",
-      "date": "10/31/2026",
-      "url": "https://employment.ucsd.edu/jobs?keyword=142034",
-      "scraped_at": "2026-11-01T21:42:54.136Z"
-    },
-    {
-      "title": "Senior Director Infrastructure & Operations",
-      "location": "Los Angeles Medical Center",
-      "category": "Information Technology",
-      "date": "10/31/2026",
-      "url": "https://uclahealth.avature.net/careers/JobDetail/33952",
-      "scraped_at": "2026-11-01T21:42:54.136Z"
-    },
-    {
-      "title": "Temporary Admitting Worker Positions",
-      "location": "Irvine",
-      "category": "Support Services",
-      "date": "10/31/2026",
-      "url": "https://careers-uci.icims.com/jobs/152924/job",
-      "scraped_at": "2026-10-31T16:50:48.647Z"
-    },
-    {
-      "title": "Temporary Medical Assistant Positions",
-      "location": "Irvine",
-      "category": "Ambulatory Care Clinics",
-      "date": "10/31/2026",
-      "url": "https://careers-uci.icims.com/jobs/152925/job",
-      "scraped_at": "2026-10-31T16:50:48.648Z"
     }
   ]
 }
