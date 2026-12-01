@@ -1,7 +1,87 @@
 {
-  "updated_at": "2026-11-30T06:19:58.701Z",
-  "count": 1122,
+  "updated_at": "2026-12-01T01:06:57.653Z",
+  "count": 1132,
   "results": [
+    {
+      "title": "Administrative Manager, Goldman School of Public Policy (0547U) #90080",
+      "location": "Berkeley",
+      "category": "General Administration",
+      "date": "11/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucb/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90080&PostingSeq=1&SiteId=21&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-01T01:06:56.271Z"
+    },
+    {
+      "title": "LIMS System Manager",
+      "location": "Davis",
+      "category": "N/A",
+      "date": "11/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=88464&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-01T01:06:56.271Z"
+    },
+    {
+      "title": "Administrative Coordinator, CAB - Dean's Office",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34356",
+      "scraped_at": "2026-12-01T01:06:56.271Z"
+    },
+    {
+      "title": "ARIA Clinical Program Manager - Pediatrics",
+      "location": "Los Angeles Medical Center",
+      "category": "Academic Staff",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34364",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Assistant Clinical Research Coordinator - Ophthalmology",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34377",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Institutional Housestaff Coordinator - Dean's Office",
+      "location": "Los Angeles Medical Center",
+      "category": "Instructional Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34258",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Manufacturing Associate (SRA 3) - Dean's Office",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34354",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Staff Research Associate 1 - Hematology/Oncology",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34351",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Staff Research Associate 1, Jules Stein Eye Institute",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34315",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
+    {
+      "title": "Staff Research Associate I, Jules Stein Eye Institute",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "11/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34370",
+      "scraped_at": "2026-12-01T01:06:56.272Z"
+    },
     {
       "title": "Assistant Clinical Research Coordinator",
       "location": "Irvine",
