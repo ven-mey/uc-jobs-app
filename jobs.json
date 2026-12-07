@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T23:56:12.694Z",
-  "count": 1077,
+  "updated_at": "2026-12-07T06:45:28.001Z",
+  "count": 1076,
   "results": [
     {
       "title": "Accounting Manager",
@@ -8609,14 +8609,6 @@
       "date": "11/9/2026",
       "url": "https://careers-uci.icims.com/jobs/152035/job",
       "scraped_at": "2026-11-10T22:51:34.034Z"
-    },
-    {
-      "title": "Administrative Director, Neurological Institute",
-      "location": "San Diego Health System",
-      "category": "Clinical Health Services",
-      "date": "11/7/2026",
-      "url": "https://employment.ucsd.edu/jobs?keyword=141672",
-      "scraped_at": "2026-11-08T21:41:38.863Z"
     }
   ]
 }
