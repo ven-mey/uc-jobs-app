@@ -1,7 +1,543 @@
 {
-  "updated_at": "2026-12-08T01:18:34.417Z",
-  "count": 1077,
+  "updated_at": "2026-12-08T17:41:49.963Z",
+  "count": 1144,
   "results": [
+    {
+      "title": "(RN) Registered Nurse - Hillcrest PACU",
+      "location": "San Diego Health System",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142291",
+      "scraped_at": "2026-12-08T17:41:35.982Z"
+    },
+    {
+      "title": "Academic Personnel Assistant",
+      "location": "Riverside",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://jobsportal.ucr.edu/jobs/38445097",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "Administrative Assistant III - Radiology, Westlake Village",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34439",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "Assistant Director - East Campus Facilities",
+      "location": "San Diego Health System",
+      "category": "General Services",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142229",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "Automotive Technician",
+      "location": "Santa Cruz",
+      "category": "General Services",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucsc/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90324&PostingSeq=1&SiteId=11&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "BCOE Marketing & Communications Manager",
+      "location": "Riverside",
+      "category": "Event Services",
+      "date": "12/7/2026",
+      "url": "https://jobsportal.ucr.edu/jobs/38436133",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "Blank Assistant 2",
+      "location": "Los Angeles",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/14298",
+      "scraped_at": "2026-12-08T17:41:35.983Z"
+    },
+    {
+      "title": "Break Relief RN - 4CW ICU - Santa Monica",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34650",
+      "scraped_at": "2026-12-08T17:41:35.984Z"
+    },
+    {
+      "title": "Business System Analyst",
+      "location": "Irvine",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/161702/job",
+      "scraped_at": "2026-12-08T17:41:35.984Z"
+    },
+    {
+      "title": "BUSINESS SYSTEMS ANALYST, INTELLECTUAL PROPERTY MANAGEMENT SYSTEM - REMOTE IN CA",
+      "location": "Office of the President",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucop/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90287&PostingSeq=1&SiteId=19&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:35.984Z"
+    },
+    {
+      "title": "Certified Phlebotomy Tech - Clinical Lab",
+      "location": "San Diego Health System",
+      "category": "Clinical Laboratory Services",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142321",
+      "scraped_at": "2026-12-08T17:41:37.723Z"
+    },
+    {
+      "title": "Certified Phlebotomy Tech - La Jolla",
+      "location": "San Diego Health System",
+      "category": "Clinical Laboratory Services",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142322",
+      "scraped_at": "2026-12-08T17:41:37.723Z"
+    },
+    {
+      "title": "Clinical Advisor LCSW - Primary Care Social Work (Flexible-Hybrid)",
+      "location": "Los Angeles Medical Center",
+      "category": "Care Coordination",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34647",
+      "scraped_at": "2026-12-08T17:41:37.723Z"
+    },
+    {
+      "title": "Clinical Advisor LCSW - Proactive Care/Transitions of Care (Flexible-Hybrid)",
+      "location": "Los Angeles Medical Center",
+      "category": "Care Coordination",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34460",
+      "scraped_at": "2026-12-08T17:41:37.723Z"
+    },
+    {
+      "title": "Clinical Nurse II - Occupational Health - Orange - FT Days",
+      "location": "Irvine Healthcare",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/155517/job",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Clinical Nurse II- Oncology/BMT Irvine -FT, Night Shift",
+      "location": "Irvine Healthcare",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/162824/job",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Clinic Facilitator - Bowyer Oncology Center",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34405",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Clinic Manager - Cardia Imaging, Westwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Support Services",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34424",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Custodial Supervisor (CUSTODIAL SUPV 1)",
+      "location": "Davis",
+      "category": "Custodial Services",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=88660&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Data Center Deployment Lead",
+      "location": "Lawrence Berkeley National Lab",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://lbl.taleo.net/careersection/2/jobdetail.ftl?job=107875",
+      "scraped_at": "2026-12-08T17:41:37.724Z"
+    },
+    {
+      "title": "Data Quality Supervisor",
+      "location": "Los Angeles Medical Center",
+      "category": "Finance",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34116",
+      "scraped_at": "2026-12-08T17:41:39.439Z"
+    },
+    {
+      "title": "Director of Global Health Innovation and Impact (5219C), School of Public Health - #90343",
+      "location": "Berkeley",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucb/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90343&PostingSeq=1&SiteId=21&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:39.439Z"
+    },
+    {
+      "title": "Disability Specialist",
+      "location": "Los Angeles",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/14397",
+      "scraped_at": "2026-12-08T17:41:39.439Z"
+    },
+    {
+      "title": "Executive, Strategy and Execution Officer",
+      "location": "Santa Cruz",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucsc/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90323&PostingSeq=1&SiteId=11&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:39.440Z"
+    },
+    {
+      "title": "Executive Director of Development, CFR",
+      "location": "San Diego",
+      "category": "Advancement/Fundraising",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142373",
+      "scraped_at": "2026-12-08T17:41:39.440Z"
+    },
+    {
+      "title": "Facilities Mechanic",
+      "location": "Los Angeles",
+      "category": "General Services",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/13970",
+      "scraped_at": "2026-12-08T17:41:39.440Z"
+    },
+    {
+      "title": "Facilities Mechanic (HVAC)",
+      "location": "Los Angeles",
+      "category": "General Services",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/14336",
+      "scraped_at": "2026-12-08T17:41:39.442Z"
+    },
+    {
+      "title": "Front Office Admin Support - Neurology & Neurosurgery, Westlake Village",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34458",
+      "scraped_at": "2026-12-08T17:41:39.443Z"
+    },
+    {
+      "title": "Front Office Admin Support - Primary & Specialty Care, Simi Valley",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34448",
+      "scraped_at": "2026-12-08T17:41:39.443Z"
+    },
+    {
+      "title": "Front Office Admin Support - Specialties, Calabasas",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34501",
+      "scraped_at": "2026-12-08T17:41:39.443Z"
+    },
+    {
+      "title": "Information Governance Analyst (Hybrid)",
+      "location": "Merced",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90352&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Lead Educational Technology Specialist (EDUC TCHL SPEC 3 TX)",
+      "location": "Davis",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90329&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Licensed Clinical Social Worker",
+      "location": "Davis",
+      "category": "Care Coordination",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90301&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Licensed Clinical Social Worker (LCSW)",
+      "location": "Davis Health System",
+      "category": "Care Coordination",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=88762&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "LVN Supervisor- Primary Care & Pediatrics, Brentwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34438",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Medical Assistant 2 (MA) - Ambulatory Specialty Care",
+      "location": "Davis Health System",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90251&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Mental Health Clinical Operations Supervisor",
+      "location": "Riverside",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/7/2026",
+      "url": "https://jobsportal.ucr.edu/jobs/37134850",
+      "scraped_at": "2026-12-08T17:41:41.131Z"
+    },
+    {
+      "title": "Network Operations Analyst",
+      "location": "Davis Health System",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=87315&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:42.717Z"
+    },
+    {
+      "title": "Pathology Assistant 4 HX",
+      "location": "Davis Health System",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=86835&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:42.717Z"
+    },
+    {
+      "title": "Patient Service Representative - Pediatrics, Porter Ranch",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34467",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "Patient Service Representative - Westlake Village Triunfo Primary and Specialty Care",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34409",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "Patient Services Representative",
+      "location": "Davis Health System",
+      "category": "Support Services",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90338&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "PD Occupational Therapist I or II- Occupational Therapy IP Orange- Day Shift",
+      "location": "Irvine Healthcare",
+      "category": "Rehabilitation",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/152746/job",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "Per Diem Emergency Trauma Tech - ED -Midshift (12p-12:30a) - Placentia",
+      "location": "Irvine Healthcare",
+      "category": "Emergency Health",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/152438/job",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "Per Diem Speech Pathologist - Acute Rehab - Days",
+      "location": "Irvine Healthcare",
+      "category": "Rehabilitation",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/160085/job",
+      "scraped_at": "2026-12-08T17:41:42.718Z"
+    },
+    {
+      "title": "Pharmacy Tech III - Encinitas Outpatient",
+      "location": "San Diego Health System",
+      "category": "Clinical Health Services",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142449",
+      "scraped_at": "2026-12-08T17:41:45.022Z"
+    },
+    {
+      "title": "Plumber",
+      "location": "Los Angeles",
+      "category": "Skilled Crafts and Trades",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/14333",
+      "scraped_at": "2026-12-08T17:41:45.022Z"
+    },
+    {
+      "title": "Product Engineer",
+      "location": "San Diego",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142395",
+      "scraped_at": "2026-12-08T17:41:45.022Z"
+    },
+    {
+      "title": "Program Manager, Center for Critical Korean Studies",
+      "location": "Irvine",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careers-uci.icims.com/jobs/161900/job",
+      "scraped_at": "2026-12-08T17:41:45.022Z"
+    },
+    {
+      "title": "RN - Cardiomyopathy, Westwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34426",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - Interventional Radiology",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34367",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - Interventional Radiology",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34403",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - Med Surg/ Telemetry- Emergency Care Unit (Overflow)- Westwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34436",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - Operating Room, Santa Monica Surgery Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/32579",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - Pediatric Critical Care Transport - Westwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/33007",
+      "scraped_at": "2026-12-08T17:41:45.023Z"
+    },
+    {
+      "title": "RN - PEP C, Westwood",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34462",
+      "scraped_at": "2026-12-08T17:41:46.617Z"
+    },
+    {
+      "title": "RN - PTU/PACU, West Valley Surgery Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34444",
+      "scraped_at": "2026-12-08T17:41:46.617Z"
+    },
+    {
+      "title": "RN Case Manager - UCLA Ronald Reagan ECU",
+      "location": "Los Angeles Medical Center",
+      "category": "Care Coordination",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34333",
+      "scraped_at": "2026-12-08T17:41:46.617Z"
+    },
+    {
+      "title": "Small Animal Medicine Technician (ANML HEALTH TCHN 3 VMTH)",
+      "location": "Davis",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90220&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:46.617Z"
+    },
+    {
+      "title": "SR. INSTRUCTIONAL DESIGNER & TRAINER",
+      "location": "UCPath Center - Riverside",
+      "category": "Human Resources",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucop/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90284&PostingSeq=1&SiteId=19&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:46.618Z"
+    },
+    {
+      "title": "Sr. Licensed Vocational Nurse (LVN) Urology Clinics",
+      "location": "Davis Health System",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90349&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:46.618Z"
+    },
+    {
+      "title": "Sr. LVN - Pediatrics, West LA",
+      "location": "Los Angeles Medical Center",
+      "category": "Nursing",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34508",
+      "scraped_at": "2026-12-08T17:41:46.618Z"
+    },
+    {
+      "title": "Staff Research Associate 1 - OBGYN",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34299",
+      "scraped_at": "2026-12-08T17:41:46.618Z"
+    },
+    {
+      "title": "Steam Operator Engineer - RS",
+      "location": "Los Angeles",
+      "category": "Skilled Crafts and Trades",
+      "date": "12/7/2026",
+      "url": "https://jobs.ucla.edu/jobs/13971",
+      "scraped_at": "2026-12-08T17:41:46.618Z"
+    },
+    {
+      "title": "Sterile Processing Tech - West Valley Surgery Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Support Services",
+      "date": "12/7/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34376",
+      "scraped_at": "2026-12-08T17:41:48.414Z"
+    },
+    {
+      "title": "SYSTEMWIDE DIGITAL POLICY & GOVERNMENT ANALYST - REMOTE IN CA",
+      "location": "Office of the President",
+      "category": "N/A",
+      "date": "12/7/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucop/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90277&PostingSeq=1&SiteId=19&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T17:41:48.414Z"
+    },
+    {
+      "title": "UB High School Coordinator",
+      "location": "Riverside",
+      "category": "Student Services",
+      "date": "12/7/2026",
+      "url": "https://jobsportal.ucr.edu/jobs/38377696",
+      "scraped_at": "2026-12-08T17:41:48.414Z"
+    },
     {
       "title": "Chief of Staff (MUSEUM EDUC MGR 2)",
       "location": "Davis",
