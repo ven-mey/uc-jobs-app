@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T06:45:28.001Z",
-  "count": 1076,
+  "updated_at": "2026-12-08T01:18:34.417Z",
+  "count": 1077,
   "results": [
+    {
+      "title": "Chief of Staff (MUSEUM EDUC MGR 2)",
+      "location": "Davis",
+      "category": "Instructional Services",
+      "date": "12/6/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90293&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-08T01:18:33.111Z"
+    },
     {
       "title": "Accounting Manager",
       "location": "Davis",
