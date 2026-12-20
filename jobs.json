@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-20T03:44:35.545Z",
-  "count": 1111,
+  "updated_at": "2026-12-20T11:40:04.551Z",
+  "count": 1112,
   "results": [
+    {
+      "title": "Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3)",
+      "location": "Davis",
+      "category": "Clinical Laboratory Services",
+      "date": "12/18/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=85166&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-20T11:40:03.059Z"
+    },
     {
       "title": "(CLS) Point of Care Coordinator - Lab Point of Car",
       "location": "San Diego Health System",
