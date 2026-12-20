@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-20T11:40:04.551Z",
-  "count": 1112,
+  "updated_at": "2026-12-20T16:51:34.254Z",
+  "count": 1113,
   "results": [
+    {
+      "title": "STERILE PROCESSING TCHN 3",
+      "location": "San Diego Health System",
+      "category": "Clinical Support Services",
+      "date": "12/19/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142634",
+      "scraped_at": "2026-12-20T16:51:32.032Z"
+    },
     {
       "title": "Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3)",
       "location": "Davis",
