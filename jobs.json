@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T21:07:20.066Z",
-  "count": 1113,
+  "updated_at": "2026-12-21T04:02:52.540Z",
+  "count": 1110,
   "results": [
     {
       "title": "STERILE PROCESSING TCHN 3",
@@ -8881,30 +8881,6 @@
       "date": "11/23/2026",
       "url": "https://careers-uci.icims.com/jobs/158006/job",
       "scraped_at": "2026-11-24T16:59:12.380Z"
-    },
-    {
-      "title": "Back Office Supervisor - Irvine Ghei Ophthalmology Clin - FT Days",
-      "location": "Irvine Healthcare",
-      "category": "Ambulatory Care Clinics",
-      "date": "11/21/2026",
-      "url": "https://careers-uci.icims.com/jobs/152932/job",
-      "scraped_at": "2026-11-22T23:15:28.574Z"
-    },
-    {
-      "title": "HLT III - Irvine Ghei Ophthalmology Clin - FT Days",
-      "location": "Irvine Healthcare",
-      "category": "Clinical Laboratory Services",
-      "date": "11/21/2026",
-      "url": "https://careers-uci.icims.com/jobs/154398/job",
-      "scraped_at": "2026-11-22T23:15:28.574Z"
-    },
-    {
-      "title": "HOSP LAB TCHN 2 PD - Irvine Ghei Ophthalmology Clin| - Varied",
-      "location": "Irvine Healthcare",
-      "category": "Clinical Laboratory Services",
-      "date": "11/21/2026",
-      "url": "https://careers-uci.icims.com/jobs/153304/job",
-      "scraped_at": "2026-11-22T23:15:28.575Z"
     }
   ]
 }
