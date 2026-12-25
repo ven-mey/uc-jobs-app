@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T13:05:26.849Z",
-  "count": 1088,
+  "updated_at": "2026-12-25T22:29:36.038Z",
+  "count": 1089,
   "results": [
+    {
+      "title": "Nurse Supervisor - Otolaryngology",
+      "location": "San Diego Health System",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/24/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142005",
+      "scraped_at": "2026-12-25T22:29:34.781Z"
+    },
     {
       "title": "Administrative Assistant  - Pfleger Liver and General Surgery",
       "location": "Los Angeles Medical Center",
