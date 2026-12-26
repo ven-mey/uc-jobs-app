@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T22:29:36.038Z",
-  "count": 1089,
+  "updated_at": "2026-12-26T04:41:10.275Z",
+  "count": 1087,
   "results": [
     {
       "title": "Nurse Supervisor - Otolaryngology",
@@ -8697,22 +8697,6 @@
       "date": "11/27/2026",
       "url": "https://employment.ucsd.edu/jobs?keyword=142275",
       "scraped_at": "2026-11-28T15:04:24.228Z"
-    },
-    {
-      "title": "Bed Placement Coordinator CN IV-Capacity Mgmnt-FT Day Shift",
-      "location": "Irvine Healthcare",
-      "category": "Nursing",
-      "date": "11/26/2026",
-      "url": "https://careers-uci.icims.com/jobs/155664/job",
-      "scraped_at": "2026-11-27T16:10:50.655Z"
-    },
-    {
-      "title": "Clinical Nurse II-Float Pool Orange and Irvine-FT Night Shift",
-      "location": "Irvine Healthcare",
-      "category": "Nursing",
-      "date": "11/26/2026",
-      "url": "https://careers-uci.icims.com/jobs/157417/job",
-      "scraped_at": "2026-11-27T16:10:50.656Z"
     }
   ]
 }
