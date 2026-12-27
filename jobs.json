@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T21:24:22.766Z",
-  "count": 1087,
+  "updated_at": "2026-12-27T04:27:20.489Z",
+  "count": 1086,
   "results": [
     {
       "title": "Nurse Supervisor - Otolaryngology",
@@ -8689,14 +8689,6 @@
       "date": "11/28/2026",
       "url": "https://uclahealth.avature.net/careers/JobDetail/34243",
       "scraped_at": "2026-11-29T15:05:23.582Z"
-    },
-    {
-      "title": "(RN) Registered Nurse - MOP Special Procedures",
-      "location": "San Diego Health System",
-      "category": "Nursing",
-      "date": "11/27/2026",
-      "url": "https://employment.ucsd.edu/jobs?keyword=142275",
-      "scraped_at": "2026-11-28T15:04:24.228Z"
     }
   ]
 }
