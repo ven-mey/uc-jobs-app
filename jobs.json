@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T21:53:36.104Z",
-  "count": 1086,
+  "updated_at": "2026-12-28T04:53:09.101Z",
+  "count": 1083,
   "results": [
     {
       "title": "Nurse Supervisor - Otolaryngology",
@@ -8665,30 +8665,6 @@
       "date": "11/29/2026",
       "url": "https://uclahealth.avature.net/careers/JobDetail/34370",
       "scraped_at": "2026-12-01T01:06:56.272Z"
-    },
-    {
-      "title": "Assistant Clinical Research Coordinator",
-      "location": "Irvine",
-      "category": "Clinical Laboratory Services",
-      "date": "11/28/2026",
-      "url": "https://careers-uci.icims.com/jobs/159788/job",
-      "scraped_at": "2026-11-29T15:05:23.580Z"
-    },
-    {
-      "title": "Central Service Tech II",
-      "location": "Los Angeles Medical Center",
-      "category": "Clinical Support Services",
-      "date": "11/28/2026",
-      "url": "https://uclahealth.avature.net/careers/JobDetail/34062",
-      "scraped_at": "2026-11-29T15:05:23.581Z"
-    },
-    {
-      "title": "Endpoint Operations Support Analyst",
-      "location": "Los Angeles Medical Center",
-      "category": "Information Technology",
-      "date": "11/28/2026",
-      "url": "https://uclahealth.avature.net/careers/JobDetail/34243",
-      "scraped_at": "2026-11-29T15:05:23.582Z"
     }
   ]
 }
