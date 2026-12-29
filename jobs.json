@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-29T01:29:43.327Z",
-  "count": 1077,
+  "updated_at": "2026-12-29T14:35:14.461Z",
+  "count": 1096,
   "results": [
+    {
+      "title": "Applications Programmer (APPLICATIONS PROGR 4 TX)",
+      "location": "Davis",
+      "category": "N/A",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90704&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:09.211Z"
+    },
+    {
+      "title": "Assistant Nurse Manager - Main OR (NURSE SVC SUPV 2)",
+      "location": "Davis Health System",
+      "category": "Nursing",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=87805&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:09.211Z"
+    },
+    {
+      "title": "Clinical Social Worker III",
+      "location": "San Diego Health System",
+      "category": "Care Coordination",
+      "date": "12/28/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142197",
+      "scraped_at": "2026-12-29T14:35:09.211Z"
+    },
+    {
+      "title": "Communications Specialist",
+      "location": "San Diego Health System",
+      "category": "General Administration",
+      "date": "12/28/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142606",
+      "scraped_at": "2026-12-29T14:35:09.211Z"
+    },
+    {
+      "title": "Emergency Trauma Tech-Mid Shift-West Valley",
+      "location": "Los Angeles Medical Center",
+      "category": "Emergency Health",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/33533",
+      "scraped_at": "2026-12-29T14:35:09.212Z"
+    },
+    {
+      "title": "Financial Analyst (FINANCIAL ANL 2 CX)",
+      "location": "Davis",
+      "category": "N/A",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90697&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:09.212Z"
+    },
+    {
+      "title": "Front Desk Admin Support - Primary & Specialty Care San Luis Obispo",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34743",
+      "scraped_at": "2026-12-29T14:35:09.212Z"
+    },
+    {
+      "title": "Groundskeeper - Mid Wilshire",
+      "location": "Los Angeles Medical Center",
+      "category": "General Services",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/35024",
+      "scraped_at": "2026-12-29T14:35:09.212Z"
+    },
+    {
+      "title": "Home Care Services Administrator",
+      "location": "Davis Health System",
+      "category": "Health Care Administration",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90563&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:09.212Z"
+    },
+    {
+      "title": "Intensive Case Management Coordinator",
+      "location": "Los Angeles Medical Center",
+      "category": "N/A",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34821",
+      "scraped_at": "2026-12-29T14:35:10.788Z"
+    },
+    {
+      "title": "Intensive Case Management Coordinator (Limited - 6 Months)",
+      "location": "Los Angeles Medical Center",
+      "category": "N/A",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34819",
+      "scraped_at": "2026-12-29T14:35:10.788Z"
+    },
+    {
+      "title": "Intensive Case Management Team Lead, Non Clinical",
+      "location": "Los Angeles Medical Center",
+      "category": "N/A",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34238",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Licensed Clinical Social Worker (ED)",
+      "location": "Davis Health System",
+      "category": "Care Coordination",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90422&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Licensed Clinical Social Worker - UCLA West Valley Medical Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Care Coordination",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34552",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Medical Assistant II - KOP ORTHOPEDICS",
+      "location": "San Diego Health System",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/28/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142618",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Outpatient Surgery Clinical Support Supv 1",
+      "location": "Davis Health System",
+      "category": "Clinical Research",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90582&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Patient Service Representative - San Luis Obispo, Primary & Specialty Care",
+      "location": "Los Angeles Medical Center",
+      "category": "General Administration",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34744",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "Patient Services Representative 3",
+      "location": "Davis Health System",
+      "category": "Support Services",
+      "date": "12/28/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90685&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-29T14:35:10.789Z"
+    },
+    {
+      "title": "RN Case Manager - UCLA West Valley Medical Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Care Coordination",
+      "date": "12/28/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34551",
+      "scraped_at": "2026-12-29T14:35:12.415Z"
+    },
     {
       "title": "Communications Specialist (WRITER)",
       "location": "Davis",
