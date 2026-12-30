@@ -1,7 +1,119 @@
 {
-  "updated_at": "2026-12-30T13:41:59.929Z",
-  "count": 1036,
+  "updated_at": "2026-12-30T23:36:13.638Z",
+  "count": 1050,
   "results": [
+    {
+      "title": "(NP) Nurse Practitioner - Primary Care",
+      "location": "San Diego Health System",
+      "category": "Nursing",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142637",
+      "scraped_at": "2026-12-30T23:36:10.715Z"
+    },
+    {
+      "title": "(PA) NeuroUrology Physician Assistant",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142657",
+      "scraped_at": "2026-12-30T23:36:10.716Z"
+    },
+    {
+      "title": "(PA) Physician Assistant - Primary Care",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142638",
+      "scraped_at": "2026-12-30T23:36:10.717Z"
+    },
+    {
+      "title": "Clinical Social Worker II/III- East Campus",
+      "location": "San Diego Health System",
+      "category": "Care Coordination",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142674",
+      "scraped_at": "2026-12-30T23:36:10.717Z"
+    },
+    {
+      "title": "Credentialing Specialist",
+      "location": "Los Angeles Medical Center",
+      "category": "Support Services",
+      "date": "12/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/35048",
+      "scraped_at": "2026-12-30T23:36:10.717Z"
+    },
+    {
+      "title": "Epic Research, Forward, Velos CTMS Manager",
+      "location": "San Diego Health System",
+      "category": "Information Technology",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142619",
+      "scraped_at": "2026-12-30T23:36:10.718Z"
+    },
+    {
+      "title": "Experience Improvement Specialist",
+      "location": "San Diego Health System",
+      "category": "General Administration",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142484",
+      "scraped_at": "2026-12-30T23:36:10.718Z"
+    },
+    {
+      "title": "Manager - Government  Billing and Follow Up",
+      "location": "San Diego Health System",
+      "category": "Finance",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142544",
+      "scraped_at": "2026-12-30T23:36:10.718Z"
+    },
+    {
+      "title": "MRI Technologist",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Health Services",
+      "date": "12/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34666",
+      "scraped_at": "2026-12-30T23:36:10.718Z"
+    },
+    {
+      "title": "Pharmacy Tech III - Endocrinology",
+      "location": "San Diego Health System",
+      "category": "Clinical Health Services",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142686",
+      "scraped_at": "2026-12-30T23:36:10.718Z"
+    },
+    {
+      "title": "Primary Care Physician, Toluca Lake, Burbank",
+      "location": "Los Angeles Medical Center",
+      "category": "Physician",
+      "date": "12/29/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/35051",
+      "scraped_at": "2026-12-30T23:36:12.207Z"
+    },
+    {
+      "title": "Sr. Epic Clinical Research Analyst - Hybrid",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142495",
+      "scraped_at": "2026-12-30T23:36:12.207Z"
+    },
+    {
+      "title": "Sr. Epic Forward Analyst - Hybrid",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142620",
+      "scraped_at": "2026-12-30T23:36:12.207Z"
+    },
+    {
+      "title": "Staff Research Associate - CMM",
+      "location": "San Diego Health System",
+      "category": "Clinical Laboratory Services",
+      "date": "12/29/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142663",
+      "scraped_at": "2026-12-30T23:36:12.207Z"
+    },
     {
       "title": "Applications Programmer (APPLICATIONS PROGR 4 TX)",
       "location": "Davis",
