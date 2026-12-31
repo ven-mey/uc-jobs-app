@@ -1,7 +1,255 @@
 {
-  "updated_at": "2026-12-31T13:55:10.724Z",
-  "count": 991,
+  "updated_at": "2026-12-31T23:10:15.917Z",
+  "count": 1022,
   "results": [
+    {
+      "title": "(RN) Nurse Manager - Moores Cancer Center Infusion",
+      "location": "San Diego Health System",
+      "category": "Nursing",
+      "date": "12/30/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142687",
+      "scraped_at": "2026-12-31T23:10:07.007Z"
+    },
+    {
+      "title": "Cardiothoracic Progressive Care Patient Support Services Supervisor 1",
+      "location": "Davis Health System",
+      "category": "Support Services",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90166&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:07.007Z"
+    },
+    {
+      "title": "Clinical Research Applications Analyst - Hybrid",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/30/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142621",
+      "scraped_at": "2026-12-31T23:10:07.008Z"
+    },
+    {
+      "title": "Clinical Research Coordinator - Pediatrics",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Laboratory Services",
+      "date": "12/30/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/31950",
+      "scraped_at": "2026-12-31T23:10:07.008Z"
+    },
+    {
+      "title": "Clinical Senior Pharmacist - Transitions of Care",
+      "location": "Davis Health System",
+      "category": "Clinical Health Services",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90157&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:07.008Z"
+    },
+    {
+      "title": "Clinic Manager, West Hills Orthopedic Surgery",
+      "location": "Los Angeles Medical Center",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/30/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34734",
+      "scraped_at": "2026-12-31T23:10:07.008Z"
+    },
+    {
+      "title": "Float Inpatient Pharmacy Technician (Full-Time, Evening Shifts) - UCLA West Valley Medical Center",
+      "location": "Los Angeles Medical Center",
+      "category": "Clinical Health Services",
+      "date": "12/30/2026",
+      "url": "https://uclahealth.avature.net/careers/JobDetail/34822",
+      "scraped_at": "2026-12-31T23:10:07.009Z"
+    },
+    {
+      "title": "Front Desk Coordinator - Outpatient Psychiatry",
+      "location": "San Diego Health System",
+      "category": "Support Services",
+      "date": "12/30/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142712",
+      "scraped_at": "2026-12-31T23:10:07.009Z"
+    },
+    {
+      "title": "Medical Assistant 1 (MA) Family Practice",
+      "location": "Davis Health System",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90712&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:07.009Z"
+    },
+    {
+      "title": "Patient Services Representative 2",
+      "location": "Davis Health System",
+      "category": "Support Services",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90553&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:08.586Z"
+    },
+    {
+      "title": "Patient Services Representative Lead",
+      "location": "Davis Health System",
+      "category": "Support Services",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90682&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:08.586Z"
+    },
+    {
+      "title": "Sr. Beacon Application Analyst - Hybrid",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/30/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142704",
+      "scraped_at": "2026-12-31T23:10:08.586Z"
+    },
+    {
+      "title": "Sr. Clinical Research Applications Analyst-Hybrid",
+      "location": "San Diego Health System",
+      "category": "N/A",
+      "date": "12/30/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142622",
+      "scraped_at": "2026-12-31T23:10:08.586Z"
+    },
+    {
+      "title": "Trauma and Acute Care Surgery APP Supervisor 2",
+      "location": "Davis Health System",
+      "category": "Nursing",
+      "date": "12/30/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90733&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:08.587Z"
+    },
+    {
+      "title": "Analytical Section Supervisor (LAB RSCH SUPV 2)",
+      "location": "Davis",
+      "category": "Clinical Laboratory Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=88445&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:08.587Z"
+    },
+    {
+      "title": "Assistant Nurse Manager (AN2) T-5 Medical Surgical ICU",
+      "location": "Davis Health System",
+      "category": "Nursing",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90465&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:08.587Z"
+    },
+    {
+      "title": "Clinical Engineer 3",
+      "location": "Davis Health System",
+      "category": "Engineering",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=89631&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:10.007Z"
+    },
+    {
+      "title": "Computer Resources Specialist 1",
+      "location": "Davis",
+      "category": "Information Technology",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90630&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:10.007Z"
+    },
+    {
+      "title": "CT TCHNO LD",
+      "location": "Davis Health System",
+      "category": "Clinical Health Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=80683&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:10.007Z"
+    },
+    {
+      "title": "Epic Radiant Analyst",
+      "location": "Davis Health System",
+      "category": "N/A",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=89881&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:10.007Z"
+    },
+    {
+      "title": "GMP Quality Assurance Associate",
+      "location": "Davis",
+      "category": "Clinical Laboratory Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90624&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:10.008Z"
+    },
+    {
+      "title": "Senior Enterprise Program Manager",
+      "location": "Davis Health System",
+      "category": "Information Technology",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90710&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:11.720Z"
+    },
+    {
+      "title": "Senior Orthopaedic Technician",
+      "location": "Davis Health System",
+      "category": "Ambulatory Care Clinics",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90232&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:11.721Z"
+    },
+    {
+      "title": "Small Animal Clinical Urinary And Extracorporeal Medicine Fellow (VETERINARIAN 3)",
+      "location": "Davis",
+      "category": "Clinical Laboratory Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90709&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:11.721Z"
+    },
+    {
+      "title": "Sous Chef (QA CHEF 3)",
+      "location": "Davis",
+      "category": "Food Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90664&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:11.721Z"
+    },
+    {
+      "title": "Sr. Licensed Vocational Nurse (LVN) - Ambulatory Care",
+      "location": "Davis Health System",
+      "category": "Nursing",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90724&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.451Z"
+    },
+    {
+      "title": "Sr. Physician Assistant - UCD Heart Center",
+      "location": "Davis Health System",
+      "category": "Physician",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=78536&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.451Z"
+    },
+    {
+      "title": "Sterile Processing Supervisor 1",
+      "location": "Davis Health System",
+      "category": "Clinical Health Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90662&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.451Z"
+    },
+    {
+      "title": "Sterile Processing Technician 1",
+      "location": "Davis Health System",
+      "category": "Clinical Support Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90660&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.452Z"
+    },
+    {
+      "title": "UC Immigrant Legal Services Staff Attorney (LEGAL SVC ADVISOR 2)",
+      "location": "Davis",
+      "category": "Legal",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdavis/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90700&PostingSeq=1&SiteId=7&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.452Z"
+    },
+    {
+      "title": "Vendor Relations Supervisor",
+      "location": "Davis Health System",
+      "category": "Clinical Health Services",
+      "date": "12/29/2026",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucdmed/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90672&PostingSeq=1&SiteId=5&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2026-12-31T23:10:13.452Z"
+    },
     {
       "title": "(NP) Nurse Practitioner - Primary Care",
       "location": "San Diego Health System",
