@@ -1,7 +1,151 @@
 {
-  "updated_at": "2027-01-01T05:29:35.727Z",
-  "count": 958,
+  "updated_at": "2027-01-01T14:31:51.664Z",
+  "count": 976,
   "results": [
+    {
+      "title": "Administrative Assistant I (Limited Pool)",
+      "location": "Merced",
+      "category": "General Administration",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90609&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.691Z"
+    },
+    {
+      "title": "Administrative Assistant II (Limited Pool)",
+      "location": "Merced",
+      "category": "General Administration",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90608&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Assistant Animal Technician (Limited Pool)",
+      "location": "Merced",
+      "category": "Clinical Laboratory Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90587&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Assistant Cook (Limited Pool)",
+      "location": "Merced",
+      "category": "Food Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90605&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Assistant Storekeeper (Limited Pool)",
+      "location": "Merced",
+      "category": "General Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90603&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Clerk (Limited Pool)",
+      "location": "Merced",
+      "category": "General Administration",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90592&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Cook (Limited Pool)",
+      "location": "Merced",
+      "category": "Food Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90588&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Custodian (Limited Pool)",
+      "location": "Merced",
+      "category": "Custodial Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90610&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Groundskeeper (Limited Pool)",
+      "location": "Merced",
+      "category": "General Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90602&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Lab Assistant I (Limited Pool)",
+      "location": "Merced",
+      "category": "Clinical Laboratory Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90596&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:40.692Z"
+    },
+    {
+      "title": "Lab Assistant II (Limited Pool)",
+      "location": "Merced",
+      "category": "Clinical Laboratory Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90597&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Laborer (Limited Pool)",
+      "location": "Merced",
+      "category": "Skilled Crafts and Trades",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90600&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Sales Floor Lead (Limited Pool)",
+      "location": "Merced",
+      "category": "General Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90606&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Senior Food Service Worker (Limited Pool)",
+      "location": "Merced",
+      "category": "Food Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90607&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Sr. Clerk (Limited Pool)",
+      "location": "Merced",
+      "category": "General Administration",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90594&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Staff Research Associate 1 (Limited Pool)",
+      "location": "Merced",
+      "category": "Clinical Laboratory Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90589&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "Staff Research Associate 2 (Limited Pool)",
+      "location": "Merced",
+      "category": "Clinical Laboratory Services",
+      "date": "1/1/2027",
+      "url": "https://careerspub.universityofcalifornia.edu/psc/ucm/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&JobOpeningId=90591&PostingSeq=1&SiteId=25&languageCd=ENG&FOCUS=Applicant",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
+    {
+      "title": "IS Customer Support Services Analyst",
+      "location": "San Diego Health System",
+      "category": "Information Technology",
+      "date": "12/31/2026",
+      "url": "https://employment.ucsd.edu/jobs?keyword=142711",
+      "scraped_at": "2027-01-01T14:31:48.246Z"
+    },
     {
       "title": "(RN) Nurse Manager - Moores Cancer Center Infusion",
       "location": "San Diego Health System",
